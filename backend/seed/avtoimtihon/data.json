@@ -54143,6 +54143,200 @@
     }
    ],
    "source": "ptest"
+  },
+  {
+   "ext_id": "avtoimtihon-1287",
+   "category": "special_vehicle_priority",
+   "image": "images/i1287_1.webp",
+   "texts": {
+    "ru": "На каком рисунке правильно показан обгон транспортного средства с включёнными проблесковыми маячками синего и красного цветов и специальным звуковым сигналом?",
+    "uz-Cyrl": "Кўк ва қизил маёқчалари ҳамда махсус товушли ишораси ёқилган транспорт воситасини қувиб ўтиш қайси расмда тўғри кўрсатилган?",
+    "uz-Latn": "Ko'k va qizil mayoqchalari hamda maxsus tovushli ishorasi yoqilgan transport vositasini quvib o'tish qaysi rasmda to'g'ri ko'rsatilgan?"
+   },
+   "answers": [
+    {
+     "position": 1,
+     "correct": false,
+     "texts": {
+      "ru": "На втором рисунке",
+      "uz-Cyrl": "Иккинчи расмда",
+      "uz-Latn": "Ikkinchi rasmda"
+     }
+    },
+    {
+     "position": 2,
+     "correct": false,
+     "texts": {
+      "ru": "На первом рисунке",
+      "uz-Cyrl": "Биринчи расмда",
+      "uz-Latn": "Birinchi rasmda"
+     }
+    },
+    {
+     "position": 3,
+     "correct": false,
+     "texts": {
+      "ru": "На обоих рисунках обгон показан правильно",
+      "uz-Cyrl": "Ҳар иккисида тўғри кўрсатилган",
+      "uz-Latn": "Har ikkisida to'g'ri ko'rsatilgan"
+     }
+    },
+    {
+     "position": 4,
+     "correct": true,
+     "texts": {
+      "ru": "На обоих рисунках обгон показан неправильно",
+      "uz-Cyrl": "Ҳар иккисида нотўғри кўрсатилган",
+      "uz-Latn": "Har ikkisida noto'g'ri ko'rsatilgan"
+     }
+    }
+   ],
+   "source": "ptest"
+  },
+  {
+   "ext_id": "avtoimtihon-1288",
+   "category": "signs_mandatory",
+   "image": "images/i1288_1.webp",
+   "texts": {
+    "ru": "На каком рисунке разрешён разворот?",
+    "uz-Cyrl": "Қайси расмда қайрилиб олишга рухсат этилади?",
+    "uz-Latn": "Qaysi rasmda qayrilib olishga ruxsat etiladi?"
+   },
+   "answers": [
+    {
+     "position": 1,
+     "correct": false,
+     "texts": {
+      "ru": "На обоих рисунках разрешён",
+      "uz-Cyrl": "Ҳар иккисида рухсат этилади",
+      "uz-Latn": "Har ikkisida ruxsat etiladi"
+     }
+    },
+    {
+     "position": 2,
+     "correct": false,
+     "texts": {
+      "ru": "На рисунке справа",
+      "uz-Cyrl": "Ўнгдаги расмда",
+      "uz-Latn": "O'ngdagi rasmda"
+     }
+    },
+    {
+     "position": 3,
+     "correct": false,
+     "texts": {
+      "ru": "На обоих рисунках запрещён",
+      "uz-Cyrl": "Ҳар иккисида тақиқланади",
+      "uz-Latn": "Har ikkisida taqiqlanadi"
+     }
+    },
+    {
+     "position": 4,
+     "correct": true,
+     "texts": {
+      "ru": "На рисунке слева",
+      "uz-Cyrl": "Чапдаги расмда",
+      "uz-Latn": "Chapdagi rasmda"
+     }
+    }
+   ],
+   "source": "ptest"
+  },
+  {
+   "ext_id": "avtoimtihon-1289",
+   "category": "general_rules",
+   "texts": {
+    "ru": "На какой срок (сколько лет) выдается национальное водительское удостоверение?",
+    "uz-Cyrl": "Миллий ҳайдовчилик гувоҳномаси қанча муддатга (неча йилга) берилади?",
+    "uz-Latn": "Milliy haydovchilik guvohnomasi qancha muddatga (necha yilga) beriladi?"
+   },
+   "answers": [
+    {
+     "position": 1,
+     "correct": false,
+     "texts": {
+      "ru": "На 5 лет",
+      "uz-Cyrl": "5 йилга",
+      "uz-Latn": "5 yilga"
+     }
+    },
+    {
+     "position": 2,
+     "correct": true,
+     "texts": {
+      "ru": "На 10 лет",
+      "uz-Cyrl": "10 йилга",
+      "uz-Latn": "10 yilga"
+     }
+    },
+    {
+     "position": 3,
+     "correct": false,
+     "texts": {
+      "ru": "На 15 лет",
+      "uz-Cyrl": "15 йилга",
+      "uz-Latn": "15 yilga"
+     }
+    },
+    {
+     "position": 4,
+     "correct": false,
+     "texts": {
+      "ru": "На 20 лет",
+      "uz-Cyrl": "20 йилга",
+      "uz-Latn": "20 yilga"
+     }
+    }
+   ],
+   "source": "ptest"
+  },
+  {
+   "ext_id": "avtoimtihon-1290",
+   "category": "general_rules",
+   "texts": {
+    "ru": "В каком порядке осуществляется подача обращения на замену национального водительского удостоверения?",
+    "uz-Cyrl": "Миллий ҳайдовчилик гувоҳномасини алмаштириш учун мурожаат қилиш қайси тартибда амалга оширилади?",
+    "uz-Latn": "Milliy haydovchilik guvohnomasini almashtirish uchun murojaat qilish qaysi tartibda amalga oshiriladi?"
+   },
+   "answers": [
+    {
+     "position": 1,
+     "correct": false,
+     "texts": {
+      "ru": "Только при личном обращении в подразделения ДПС с повторной сдачей теоретического экзамена",
+      "uz-Cyrl": "Фақат ЙПХ бўлинмаларига шахсан бориб, қайта назарий имтиҳон топшириш орқали",
+      "uz-Latn": "Faqat YPX bo'linmalariga shaxsan borib, qayta nazariy imtihon topshirish orqali"
+     }
+    },
+    {
+     "position": 2,
+     "correct": true,
+     "texts": {
+      "ru": "Через портал my.gov.uz или Центры государственных услуг (ЦГУ)",
+      "uz-Cyrl": "my.gov.uz портали ёки Давлат хизматлари марказлари (ДХМ) орқали",
+      "uz-Latn": "my.gov.uz portali yoki Davlat xizmatlari markazlari (DXM) orqali"
+     }
+    },
+    {
+     "position": 3,
+     "correct": false,
+     "texts": {
+      "ru": "Только онлайн через страховую компанию",
+      "uz-Cyrl": "Фақат суғурта компанияси орқали онлайн тарзда",
+      "uz-Latn": "Faqat sug'urta kompaniyasi orqali onlayn tarzda"
+     }
+    },
+    {
+     "position": 4,
+     "correct": false,
+     "texts": {
+      "ru": "В произвольный срок после истечения срока действия с сохранением права управления до получения нового",
+      "uz-Cyrl": "Муддати ўтгач янгиси олингунча бошқариш ҳуқуқи сақланиб қолган ҳолда ихтиёрий муддатда",
+      "uz-Latn": "Muddati o'tgach yangisi olinmaguncha boshqarish huquqi saqlanib qolgan holda ixtiyoriy muddatda"
+     }
+    }
+   ],
+   "source": "ptest"
   }
  ],
  "variants": [
@@ -55750,7 +55944,11 @@
    "number": 65,
    "questions": [
     "avtoimtihon-1285",
-    "avtoimtihon-1286"
+    "avtoimtihon-1286",
+    "avtoimtihon-1287",
+    "avtoimtihon-1288",
+    "avtoimtihon-1289",
+    "avtoimtihon-1290"
    ]
   }
  ],
@@ -92839,6 +93037,132 @@
      {
       "type": "muhim",
       "text": "YHQ 1-ilovasi (yoʻl belgilari), 5-boʻlim “Axborot-koʻrsatgich belgilari”: Axborot-koʻrsatgich belgilari maʼlum harakat tartiblarini kiritadi yoki ularni bekor qiladi hamda aholi punktlari va boshqa manzillarning joylashuvi haqida maʼlumot beradi.\n5.33. “Toʻxtash chizigʻi”. Svetoforning (tartibga soluvchining) taqiqlovchi ishorasida transport vositalari toʻxtaydigan yoʻnalishini bildiradi.\n5.22. “Aholi punktining boshlanishi”. Ushbu Qoidalarning aholi punktlarida harakatlanish tartibini belgilovchi talablariga amal qilinadigan joylarning nomi hamda uning boshlanishini bildiradi.\nYHQ 1-ilovasi, 7-boʻlim “Qoʻshimcha axborot belgilari”: Qoʻshimcha axborot belgilari ular bilan birgalikda qoʻllangan belgilarga aniqlik kiritish yoki ularning taʼsirini cheklash uchun qoʻllaniladi.\n7.5.4. “Amal qilish vaqti”. Belgiga kunning qaysi vaqtida amal qilishni koʻrsatadi.\n7.2.1. “Taʼsir oraligʻi”. Ogohlantiruvchi belgilar bilan belgilangan xavfli joyning uzunligini yoki taqiqlovchi va axborot-koʻrsatkich belgilarining taʼsir oraligʻini koʻrsatadi.\nRasmdagi 1-belgi (STOP) — 5.33, 4-belgi (aholi punkti nomi) — 5.22; ikkalasi axborot-koʻrsatkich belgilari. 2-belgi (8.00–17.30) — 7.5.4, 3-belgi (↑100 m↑) — 7.2.1; ular qoʻshimcha axborot belgilari. Shuning uchun toʻgʻri javob — 1 va 4."
+     }
+    ]
+   }
+  },
+  {
+   "question": "avtoimtihon-1287",
+   "legal_refs": [
+    {
+     "code": "YHQ 6-bob 26-band",
+     "title": "YHQ 6-bobi 26-bandi"
+    },
+    {
+     "code": "ПДД гл.6 п.26",
+     "title": "Пункт 26 главы 6 ПДД"
+    }
+   ],
+   "blocks": {
+    "ru": [
+     {
+      "type": "muhim",
+      "text": "Пункт 26 главы 6 ПДД (глава 6 «Преимущества специальных транспортных средств»): 26. При приближении транспортных средств оперативных и специальных служб с включенными проблесковым маячком синего или красного либо синего и красного цветов и специальным звуковым сигналом, а также сопровождаемого ими транспортного средства (транспортных средств) с включенным ближним светом фар водители обязаны уступить им дорогу.\nОбгонять данные транспортные средства запрещается.\nНа обоих рисунках синий автомобиль обгоняет автомобиль ДПС с включёнными синим и красным маячками. Пункт 26 запрещает обгон таких транспортных средств независимо от вида разметки: прерывистая линия на рисунке 2 его не разрешает, а на рисунке 1 водитель вдобавок пересекает сплошную линию. Поэтому обгон показан неправильно на обоих рисунках."
+     }
+    ],
+    "uz-Cyrl": [
+     {
+      "type": "muhim",
+      "text": "ЙҲҚ 6-боби 26-банди (6-боб «Махсус транспорт воситаларининг имтиёзлари»): 26. Ҳайдовчилар тезкор ва махсус хизматларнинг кўк ёки қизил ёхуд кўк ва қизил рангли ялт-ялт этувчи маёқчалар ва махсус товушли ишораси ёқилган ҳолда яқинлашаётган транспорт воситаларига, шунингдек уларнинг кузатувидаги, яқинни ёритувчи фара чироқлари ёқилган транспорт воситаси (транспорт воситалари)га йўл беришлари шарт.\nМазкур турдаги транспорт воситаларини қувиб ўтиш тақиқланади.\nИккала расмда ҳам кўк автомобиль кўк ва қизил маёқчалари ёқилган ЙПХ автомобилини қувиб ўтмоқда. 26-банд бундай транспорт воситасини қувиб ўтишни чизиқ туридан қатъи назар тақиқлайди: 2-расмдаги узуқ чизиқ ҳам бунга рухсат бермайди, 1-расмда эса ҳайдовчи бунга қўшимча равишда яхлит чизиқни ҳам кесиб ўтмоқда. Шунинг учун ҳар иккисида нотўғри кўрсатилган."
+     }
+    ],
+    "uz-Latn": [
+     {
+      "type": "muhim",
+      "text": "YHQ 6-bobi 26-bandi (6-bob «Maxsus transport vositalarining imtiyozlari»): 26. Haydovchilar tezkor va maxsus xizmatlarning koʻk yoki qizil yoxud koʻk va qizil rangli yalt-yalt etuvchi mayoqchalar va maxsus tovushli ishorasi yoqilgan holda yaqinlashayotgan transport vositalariga, shuningdek ularning kuzatuvidagi, yaqinni yorituvchi fara chiroqlari yoqilgan transport vositasi (transport vositalari)ga yoʻl berishlari shart.\nMazkur turdagi transport vositalarini quvib oʻtish taqiqlanadi.\nIkkala rasmda ham koʻk avtomobil koʻk va qizil mayoqchalari yoqilgan YPX avtomobilini quvib oʻtmoqda. 26-band bunday transport vositasini quvib oʻtishni chiziq turidan qatʼi nazar taqiqlaydi: 2-rasmdagi uzuq chiziq ham bunga ruxsat bermaydi, 1-rasmda esa haydovchi bunga qoʻshimcha ravishda yaxlit chiziqni ham kesib oʻtmoqda. Shuning uchun har ikkisida notoʻgʻri koʻrsatilgan."
+     }
+    ]
+   }
+  },
+  {
+   "question": "avtoimtihon-1288",
+   "legal_refs": [
+    {
+     "code": "YHQ 9-bob 62-band",
+     "title": "YHQ 9-bobi 62-bandi"
+    },
+    {
+     "code": "ПДД гл.9 п.62",
+     "title": "Пункт 62 главы 9 ПДД"
+    },
+    {
+     "code": "ПДД Прил.№1",
+     "title": "Приложение № 1 к ПДД"
+    },
+    {
+     "code": "Belgi 5.7.1",
+     "title": "знак 5.7.1"
+    },
+    {
+     "code": "Belgi 4.1.2",
+     "title": "знак 4.1.2"
+    }
+   ],
+   "blocks": {
+    "ru": [
+     {
+      "type": "muhim",
+      "text": "Приложение № 1 к ПДД, раздел 4 «Предписывающие знаки»: Предписывающие знаки предписывают или отменяют порядок движения в определенных направлениях.\n4.1.2. «Движение направо».\nРазрешается движение только в направлениях, указанных на знаках стрелками. Знаки, разрешающие поворот налево, разрешают и разворот. (Могут быть применены знаки 4.1.1 — 4.1.6 с конфигурацией стрелок, соответствующей требуемым направлениям движения на конкретном пересечении).\nПриложение № 1 к ПДД, раздел 5 «Информационно-указательные знаки»: 5.7.1, 5.7.2. «Выезд на дорогу с односторонним движением». Выезд на дорогу или проезжую часть с односторонним движением.\nПункт 62 главы 9 ПДД: 62. Разворот запрещается:\nна пешеходных переходах;\nв тоннелях;\nна мостах, путепроводах, эстакадах и под ними (за исключением участков дорог, где соответствующие дорожные знаки разрешают такой маневр);\nна железнодорожных переездах;\nв местах с видимостью дороги хотя бы в одном направлении менее 100 м.\nНа рисунке 1 (слева) под знаком «Уступите дорогу» установлен знак 5.7.1: он лишь сообщает, что пересекаемая дорога — с односторонним движением, и разворот не запрещает; перекрёстка нет в перечне мест пункта 62, где разворот запрещён. На рисунке 2 (справа) установлен знак 4.1.2 «Движение направо»: разрешено движение только направо, а разворот разрешают только знаки, разрешающие поворот налево. Поэтому разворот разрешён только на рисунке слева."
+     }
+    ],
+    "uz-Cyrl": [
+     {
+      "type": "muhim",
+      "text": "ЙҲҚ 1-иловаси, 4-бўлим «Буюрувчи белгилар»: Буюрувчи белгилар муайян ҳаракатланиш тартибини белгилайди ёки бекор қилади.\n4.1.2. «Ҳаракатланиш ўнгга».\nФақат белгиларда кўрсатилган кўрсаткичлар йўналишларида ҳаракатланишга рухсат этилади. Чапга бурилишга рухсат берувчи белгилар қайрилиб олишга ҳам рухсат беради. (Муайян кесишмада талаб этилган ҳаракатланиш йўналишига тегишли кўрсаткичларнинг шакли туширилган 4.1.1 — 4.1.6 белгиларини қўллаш мумкин).\nЙҲҚ 1-иловаси, 5-бўлим «Ахборот-кўрсатгич белгилари»: 5.7.1, 5.7.2. «Бир томонлама ҳаракатли йўлга чиқиш». Ҳаракатланиш бир томонлама бўлган йўлга ёки қатнов қисмига чиқиш.\nЙҲҚ 9-боби 62-банди: 62. Қуйидаги жойларда қайрилиб олиш тақиқланади:\nпиёдаларнинг ўтиш жойларида;\nтуннелларда;\nкўприклар, йўл ўтказгичлар, эстакадалар ва уларнинг остида (тегишли йўл белгилари билан бундай манёврни бажариш рухсат берилган йўл қисмлари бундан мустасно);\nтемир йўл кесишмаларида;\nйўлнинг кўриниши бирор-бир йўналишда 100 метрдан кам бўлган жойларда.\n1-расмда (чапда) «Йўл беринг!» белгиси остида 5.7.1 белгиси турибди: у фақат кесиб ўтилаётган йўл бир томонлама эканини билдиради ва қайрилиб олишни тақиқламайди; чорраҳа 62-бандаги тақиқ жойлари рўйхатида йўқ. 2-расмда (ўнгда) эса 4.1.2 «Ҳаракатланиш ўнгга» белгиси турибди: унда фақат ўнгга ҳаракатланишга рухсат этилади, қайрилиб олишга эса фақат чапга бурилишга рухсат берувчи белгилар рухсат беради. Шунинг учун қайрилиб олишга фақат чапдаги расмда рухсат этилади."
+     }
+    ],
+    "uz-Latn": [
+     {
+      "type": "muhim",
+      "text": "YHQ 1-ilovasi, 4-boʻlim «Buyuruvchi belgilar»: Buyuruvchi belgilar muayyan harakatlanish tartibini belgilaydi yoki bekor qiladi.\n4.1.2. “Harakatlanish oʻngga”.\nFaqat belgilarda koʻrsatilgan koʻrsatkichlar yoʻnalishlarida harakatlanishga ruxsat etiladi. Chapga burilishga ruxsat beruvchi belgilar qayrilib olishga ham ruxsat beradi. (Muayyan kesishmada talab etilgan harakatlanish yoʻnalishiga tegishli koʻrsatkichlarning shakli tushirilgan 4.1.1 — 4.1.6 belgilarini qoʻllash mumkin).\nYHQ 1-ilovasi, 5-boʻlim «Axborot-koʻrsatgich belgilari»: 5.7.1, 5.7.2. “Bir tomonlama harakatli yoʻlga chiqish”. Harakatlanish bir tomonlama boʻlgan yoʻlga yoki qatnov qismiga chiqish.\nYHQ 9-bobi 62-bandi: 62. Quyidagi joylarda qayrilib olish taqiqlanadi:\npiyodalarning oʻtish joylarida;\ntunnellarda;\nkoʻpriklar, yoʻl oʻtkazgichlar, estakadalar va ularning ostida (tegishli yoʻl belgilari bilan bunday manyovrni bajarish ruxsat berilgan yoʻl qismlari bundan mustasno);\ntemir yoʻl kesishmalarida;\nyoʻlning koʻrinishi biror-bir yoʻnalishda 100 metrdan kam boʻlgan joylarda.\n1-rasmda (chapda) «Yoʻl bering!» belgisi ostida 5.7.1 belgisi turibdi: u faqat kesib oʻtilayotgan yoʻl bir tomonlama ekanini bildiradi va qayrilib olishni taqiqlamaydi; chorraha 62-banddagi taqiq joylari roʻyxatida yoʻq. 2-rasmda (oʻngda) esa 4.1.2 «Harakatlanish oʻngga» belgisi turibdi: unda faqat oʻngga harakatlanishga ruxsat etiladi, qayrilib olishga esa faqat chapga burilishga ruxsat beruvchi belgilar ruxsat beradi. Shuning uchun qayrilib olishga faqat chapdagi rasmda ruxsat etiladi."
+     }
+    ]
+   }
+  },
+  {
+   "question": "avtoimtihon-1289",
+   "legal_refs": [],
+   "blocks": {
+    "ru": [
+     {
+      "type": "muhim",
+      "text": "Административный регламент, утверждённый постановлением Кабинета Министров от 12 апреля 2023 года № 152 (официальный текст опубликован только на узбекском языке, ниже — перевод), 3-й пункт:\n3. Национальное водительское удостоверение — официальный государственный документ, предоставляющий гражданам Республики Узбекистан право управления автомототранспортными средствами установленной категории и удостоверяющий личность его владельца.\nНациональное водительское удостоверение выдаётся заявителю сроком на 10 лет.\nПоэтому правильный ответ — на 10 лет."
+     }
+    ],
+    "uz-Cyrl": [
+     {
+      "type": "muhim",
+      "text": "Вазирлар Маҳкамасининг 2023 йил 12 апрелдаги 152-сон қарори билан тасдиқланган Маъмурий регламент, 3-банд:\n3. Миллий ҳайдовчилик гувоҳномаси — Ўзбекистон Республикаси фуқароларига белгиланган тоифадаги автомототранспорт воситаларини бошқариш ҳуқуқини берувчи ва эгасининг шахсини тасдиқловчи расмий давлат ҳужжати ҳисобланади.\nМиллий ҳайдовчилик гувоҳномаси ариза берувчига 10 йил муддатга берилади.\nШунинг учун тўғри жавоб — 10 йилга."
+     }
+    ],
+    "uz-Latn": [
+     {
+      "type": "muhim",
+      "text": "Vazirlar Mahkamasining 2023-yil 12-apreldagi 152-son qarori bilan tasdiqlangan Maʼmuriy reglament, 3-band:\n3. Milliy haydovchilik guvohnomasi — Oʻzbekiston Respublikasi fuqarolariga belgilangan toifadagi avtomototransport vositalarini boshqarish huquqini beruvchi va egasining shaxsini tasdiqlovchi rasmiy davlat hujjati hisoblanadi.\nMilliy haydovchilik guvohnomasi ariza beruvchiga 10 yil muddatga beriladi.\nShuning uchun toʻgʻri javob — 10 yilga."
+     }
+    ]
+   }
+  },
+  {
+   "question": "avtoimtihon-1290",
+   "legal_refs": [],
+   "blocks": {
+    "ru": [
+     {
+      "type": "muhim",
+      "text": "Административный регламент, утверждённый постановлением Кабинета Министров от 12 апреля 2023 года № 152 (официальный текст опубликован только на узбекском языке, ниже — перевод), пункт 2: Выдача, замена и выдача взамен утерянного национальных водительских удостоверений осуществляются через ЕПИГУ органами ГСБДД или центрами государственных услуг.\nПункт 24: 24. При изменении фамилии, имени и отчества заявителя, а также для замены национального водительского удостоверения и получения нового взамен утерянного заявитель лично обращается в орган ГСБДД или центр государственных услуг либо самостоятельно регистрируется на ЕПИГУ.\nЕПИГУ — Единый портал интерактивных государственных услуг (my.gov.uz). Значит, для замены удостоверения обращаются дистанционно через my.gov.uz либо лично в орган ГСБДД или центр государственных услуг; глава 3 регламента, посвящённая замене, сдачи экзамена не требует, а страховые компании эту услугу не оказывают. Поэтому правильный ответ — через портал my.gov.uz или центры государственных услуг (ЦГУ)."
+     }
+    ],
+    "uz-Cyrl": [
+     {
+      "type": "muhim",
+      "text": "Вазирлар Маҳкамасининг 2023 йил 12 апрелдаги 152-сон қарори билан тасдиқланган Маъмурий регламент, 2-банди: Миллий ҳайдовчилик гувоҳномаларини бериш, алмаштириш ва йўқолгани ўрнига янгисини бериш ЯИДХП орқали ДЙҲХХ органлари ёки Давлат хизматлари марказлари томонидан кўрсатилади.\n24-банд: 24. Ариза берувчининг исми, фамилияси ва отасининг исми ўзгарганда, шунингдек, миллий ҳайдовчилик гувоҳномасини алмаштириш ҳамда йўқолгани ўрнига янгисини олиш учун ДЙҲХХ органи ёки Давлат хизматлари марказига ўзи келиб мурожаат қилади ёки мустақил тарзда ЯИДХПда рўйхатдан ўтади.\nЯИДХП — Ягона интерактив давлат хизматлари портали (my.gov.uz). Демак, гувоҳномани алмаштириш учун my.gov.uz орқали масофадан ёки ДЙҲХХ органи ёхуд Давлат хизматлари марказига ўзи келиб мурожаат қилинади; регламентнинг алмаштириш тартибига бағишланган 3-бобида имтиҳон топшириш талаб қилинмайди, суғурта компанияси эса бу хизматни кўрсатмайди. Шунинг учун тўғри жавоб — my.gov.uz портали ёки Давлат хизматлари марказлари (ДХМ) орқали."
+     }
+    ],
+    "uz-Latn": [
+     {
+      "type": "muhim",
+      "text": "Vazirlar Mahkamasining 2023-yil 12-apreldagi 152-son qarori bilan tasdiqlangan Maʼmuriy reglament, 2-bandi: Milliy haydovchilik guvohnomalarini berish, almashtirish va yoʻqolgani oʻrniga yangisini berish YIDXP orqali DYHXX organlari yoki Davlat xizmatlari markazlari tomonidan koʻrsatiladi.\n24-band: 24. Ariza beruvchining ismi, familiyasi va otasining ismi oʻzgarganda, shuningdek, milliy haydovchilik guvohnomasini almashtirish hamda yoʻqolgani oʻrniga yangisini olish uchun DYHXX organi yoki Davlat xizmatlari markaziga oʻzi kelib murojaat qiladi yoki mustaqil tarzda YIDXPda roʻyxatdan oʻtadi.\nYIDXP — Yagona interaktiv davlat xizmatlari portali (my.gov.uz). Demak, guvohnomani almashtirish uchun my.gov.uz orqali masofadan yoki DYHXX organi yoxud Davlat xizmatlari markaziga oʻzi kelib murojaat qilinadi; reglamentning almashtirish tartibiga bagʻishlangan 3-bobida imtihon topshirish talab qilinmaydi, sugʻurta kompaniyasi esa bu xizmatni koʻrsatmaydi. Shuning uchun toʻgʻri javob — my.gov.uz portali yoki Davlat xizmatlari markazlari (DXM) orqali."
      }
     ]
    }
