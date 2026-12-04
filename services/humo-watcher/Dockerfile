@@ -23,11 +23,16 @@ LABEL org.opencontainers.image.source="https://github.com/sherzod-prostaleev/avt
 # (musl 1.2.6-r2 -> r3) and CVE-2026-85091 (zlib 1.3.2-r0, fixed in r1; the
 # 3.24 repo now serves 1.4-r0), all HIGH,
 # all on the same pinned Alpine 3.24.1 base in both runtime images.
+# krb5-libs followed the same day, once the gate got past the web image and
+# reached this one: 1.22.2-r1 -> 1.22.3-r0 closes 16 HIGH findings (KDC and
+# kadmind DoS / memory leaks, CVE-2026-107364, -112315..-112323, -118380,
+# -119079, -40355, -40356, -71199). The watcher never runs a KDC or kadmind;
+# the gate scans what is installed, as above.
 #
 # Named packages, not a blanket upgrade, so nothing else the base ships moves
 # without being asked for.
 RUN apk upgrade --no-cache libcrypto3 libssl3 libuuid \
-      busybox busybox-binsh ssl_client musl musl-utils zlib
+      busybox busybox-binsh ssl_client musl musl-utils zlib krb5-libs
 
 WORKDIR /app
 COPY requirements.txt requirements.lock ./
