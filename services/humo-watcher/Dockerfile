@@ -18,9 +18,16 @@ LABEL org.opencontainers.image.source="https://github.com/sherzod-prostaleev/avt
 # that it does not take our word for reachability. Cheaper to upgrade than to
 # argue with, and the same daily-Trivy-refresh mechanism will do this again.
 #
+# busybox, busybox-binsh, ssl_client, musl, musl-utils and zlib joined on
+# 2026-12-04: CVE-2026-140044 (busybox 1.37.0-r31 -> r32), CVE-2026-107891
+# (musl 1.2.6-r2 -> r3) and CVE-2026-85091 (zlib 1.3.2-r0, fixed in r1; the
+# 3.24 repo now serves 1.4-r0), all HIGH,
+# all on the same pinned Alpine 3.24.1 base in both runtime images.
+#
 # Named packages, not a blanket upgrade, so nothing else the base ships moves
 # without being asked for.
-RUN apk upgrade --no-cache libcrypto3 libssl3 libuuid
+RUN apk upgrade --no-cache libcrypto3 libssl3 libuuid \
+      busybox busybox-binsh ssl_client musl musl-utils zlib
 
 WORKDIR /app
 COPY requirements.txt requirements.lock ./

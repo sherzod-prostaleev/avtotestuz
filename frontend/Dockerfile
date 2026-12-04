@@ -43,7 +43,14 @@ ENV HOSTNAME=0.0.0.0
 # Named packages, not a blanket `apk upgrade`: a full upgrade would quietly
 # change anything the base ships, which is the reproducibility the digest pin
 # exists to protect. Add a package here when a gate names it, not before.
-RUN apk upgrade --no-cache libcrypto3 libssl3
+#
+# busybox, busybox-binsh, ssl_client, musl, musl-utils and zlib joined on
+# 2026-12-04: CVE-2026-140044 (busybox 1.37.0-r31 -> r32), CVE-2026-107891
+# (musl 1.2.6-r2 -> r3) and CVE-2026-85091 (zlib 1.3.2-r0, fixed in r1; the
+# 3.24 repo now serves 1.4-r0), all HIGH,
+# all on the same pinned Alpine 3.24.1 base in both runtime images.
+RUN apk upgrade --no-cache libcrypto3 libssl3 \
+      busybox busybox-binsh ssl_client musl musl-utils zlib
 
 RUN rm -rf \
       /usr/local/lib/node_modules/npm \
