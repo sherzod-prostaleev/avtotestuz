@@ -29,10 +29,15 @@ LABEL org.opencontainers.image.source="https://github.com/sherzod-prostaleev/avt
 # -119079, -40355, -40356, -71199). The watcher never runs a KDC or kadmind;
 # the gate scans what is installed, as above.
 #
+# sqlite-libs joined on 2026-12-19: 3.53.2-r0 -> 3.54.1-r1 closes four HIGH
+# findings (CVE-2026-119373, -119374, -119379, -119586: heap overflow, FTS5 and
+# session corruption, .recover). The watcher keeps its delivery queue in
+# SQLite (HUMO_QUEUE_DB), so unlike krb5 this library is used at run time.
+#
 # Named packages, not a blanket upgrade, so nothing else the base ships moves
 # without being asked for.
 RUN apk upgrade --no-cache libcrypto3 libssl3 libuuid \
-      busybox busybox-binsh ssl_client musl musl-utils zlib krb5-libs
+      busybox busybox-binsh ssl_client musl musl-utils zlib krb5-libs sqlite-libs
 
 WORKDIR /app
 COPY requirements.txt requirements.lock ./
