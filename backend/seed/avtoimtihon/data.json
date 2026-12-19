@@ -54337,6 +54337,311 @@
     }
    ],
    "source": "ptest"
+  },
+  {
+   "ext_id": "avtoimtihon-1291",
+   "category": "general_rules",
+   "texts": {
+    "ru": "Каков срок действия специального сертификата об успешной сдаче теоретического и практического экзаменов для получения национального водительского удостоверения?",
+    "uz-Cyrl": "Миллий ҳайдовчилик гувоҳномасини олиш учун назарий ва амалий имтиҳонларни муваффақиятли топширганлик тўғрисидаги махсус сертификатнинг амал қилиш муддати қанча?",
+    "uz-Latn": "Milliy haydovchilik guvohnomasini olish uchun nazariy va amaliy imtihonlarni muvaffaqiyatli topshirganlik to'g'risidagi maxsus sertifikatning amal qilish muddati qancha?"
+   },
+   "answers": [
+    {
+     "position": 1,
+     "correct": true,
+     "texts": {
+      "ru": "1 год",
+      "uz-Cyrl": "1 йил",
+      "uz-Latn": "1 yil"
+     }
+    },
+    {
+     "position": 2,
+     "correct": false,
+     "texts": {
+      "ru": "2 года",
+      "uz-Cyrl": "2 йил",
+      "uz-Latn": "2 yil"
+     }
+    },
+    {
+     "position": 3,
+     "correct": false,
+     "texts": {
+      "ru": "3 года",
+      "uz-Cyrl": "3 йил",
+      "uz-Latn": "3 yil"
+     }
+    }
+   ],
+   "source": "ptest"
+  },
+  {
+   "ext_id": "avtoimtihon-1292",
+   "category": "driver_duties",
+   "texts": {
+    "ru": "В каких из перечисленных случаев сотрудник ДПС вправе потребовать от водителя или пассажиров выйти из кабины транспортного средства?",
+    "uz-Cyrl": "Қуйидаги қайси ҳолларда ЙПХ ходими ҳайдовчи ёки йўловчилардан транспорт воситаси кабинасидан чиқишини талаб қилишга ҳақли?",
+    "uz-Latn": "Quyidagi qaysi hollarda YPX xodimi haydovchi yoki yo'lovchilardan transport vositasi kabinasidan chiqishini talab qilishga haqli?"
+   },
+   "answers": [
+    {
+     "position": 1,
+     "correct": false,
+     "texts": {
+      "ru": "При наличии достаточных оснований полагать, что водитель управляет транспортным средством в состоянии опьянения",
+      "uz-Cyrl": "Ҳайдовчи транспорт воситасини маст ҳолда бошқараётган деб ҳисоблашга етарли асослар мавжуд бўлганда",
+      "uz-Latn": "Haydovchi transport vositasini mast holda boshqarayotgan deb hisoblashga yetarli asoslar mavjud bo'lganda"
+     }
+    },
+    {
+     "position": 2,
+     "correct": false,
+     "texts": {
+      "ru": "В целях устранения технической неисправности транспортного средства и нарушения правил перевозки груза",
+      "uz-Cyrl": "Транспорт воситасидаги техник носозликни ва юк ташиш қоидаси бузилганлигини бартараф этиш мақсадида",
+      "uz-Latn": "Transport vositasidagi texnik nosozlikni va yuk tashish qoidasi buzilganligini bartaraf etish maqsadida"
+     }
+    },
+    {
+     "position": 3,
+     "correct": false,
+     "texts": {
+      "ru": "При возникновении необходимости проверить наличие документов на транспортное средство или документов на перевозимый в нём груз",
+      "uz-Cyrl": "Транспорт воситасига тегишли ҳужжатлар ёки унда олиб кетилаётган юк ҳужжатлари мавжудлигини текшириш зарурати юзага келганда",
+      "uz-Latn": "Transport vositasiga tegishli hujjatlar yoki unda olib ketilayotgan yuk hujjatlari mavjudligini tekshirish zarurati yuzaga kelganda"
+     }
+    },
+    {
+     "position": 4,
+     "correct": true,
+     "texts": {
+      "ru": "Во всех перечисленных случаях",
+      "uz-Cyrl": "Кўрсатилган барча ҳолларда",
+      "uz-Latn": "Ko'rsatilgan barcha hollarda"
+     }
+    }
+   ],
+   "source": "ptest"
+  },
+  {
+   "ext_id": "avtoimtihon-1293",
+   "category": "traffic_lights",
+   "image": "images/i1293_1.webp",
+   "texts": {
+    "ru": "Какие из этих светофоров разрешают трамваю движение прямо?",
+    "uz-Cyrl": "Ушбу светофорлардан қайсилари трамвайга тўғрига ҳаракатланишга рухсат беради?",
+    "uz-Latn": "Ushbu svetoforlardan qaysilari tramvayga to'g'riga harakatlanishga ruxsat beradi?"
+   },
+   "answers": [
+    {
+     "position": 1,
+     "correct": true,
+     "texts": {
+      "ru": "Первый, второй и третий",
+      "uz-Cyrl": "Биринчиси, иккинчиси ва учинчиси",
+      "uz-Latn": "Birinchisi, ikkinchisi va uchinchisi"
+     }
+    },
+    {
+     "position": 2,
+     "correct": false,
+     "texts": {
+      "ru": "Третий и четвёртый",
+      "uz-Cyrl": "Учинчиси ва тўртинчиси",
+      "uz-Latn": "Uchinchisi va to'rtinchisi"
+     }
+    },
+    {
+     "position": 3,
+     "correct": false,
+     "texts": {
+      "ru": "Только третий",
+      "uz-Cyrl": "Фақат учинчиси",
+      "uz-Latn": "Faqat uchinchisi"
+     }
+    },
+    {
+     "position": 4,
+     "correct": false,
+     "texts": {
+      "ru": "Первый и второй",
+      "uz-Cyrl": "Биринчиси ва иккинчиси",
+      "uz-Latn": "Birinchisi va ikkinchisi"
+     }
+    }
+   ],
+   "source": "ptest"
+  },
+  {
+   "ext_id": "avtoimtihon-1294",
+   "category": "intersections_equal",
+   "image": "images/i1294_1.webp",
+   "texts": {
+    "ru": "Каким по счёту проедет перекрёсток чёрный автомобиль?",
+    "uz-Cyrl": "Қора автомобиль чорраҳани нечанчи бўлиб кесиб ўтади?",
+    "uz-Latn": "Qora avtomobil chorrahani nechanchi bo'lib kesib o'tadi?"
+   },
+   "answers": [
+    {
+     "position": 1,
+     "correct": false,
+     "texts": {
+      "ru": "Третьим",
+      "uz-Cyrl": "Учинчи",
+      "uz-Latn": "Uchinchi"
+     }
+    },
+    {
+     "position": 2,
+     "correct": false,
+     "texts": {
+      "ru": "Первым",
+      "uz-Cyrl": "Биринчи",
+      "uz-Latn": "Birinchi"
+     }
+    },
+    {
+     "position": 3,
+     "correct": true,
+     "texts": {
+      "ru": "Вторым",
+      "uz-Cyrl": "Иккинчи",
+      "uz-Latn": "Ikkinchi"
+     }
+    },
+    {
+     "position": 4,
+     "correct": false,
+     "texts": {
+      "ru": "Последним",
+      "uz-Cyrl": "Охирги",
+      "uz-Latn": "Oxirgi"
+     }
+    }
+   ],
+   "source": "ptest"
+  },
+  {
+   "ext_id": "avtoimtihon-1295",
+   "category": "pedestrian_crossings_stops",
+   "image": "images/i1295_1.webp",
+   "texts": {
+    "ru": "Разрешается ли водителю автобуса высадить пассажиров в этом месте?",
+    "uz-Cyrl": "Автобус ҳайдовчисига бу жойда одам туширишга рухсат этиладими?",
+    "uz-Latn": "Avtobus haydovchisiga bu joyda odam tushirishga ruxsat etiladimi?"
+   },
+   "answers": [
+    {
+     "position": 1,
+     "correct": true,
+     "texts": {
+      "ru": "Разрешается",
+      "uz-Cyrl": "Рухсат этилади",
+      "uz-Latn": "Ruxsat etiladi"
+     }
+    },
+    {
+     "position": 2,
+     "correct": false,
+     "texts": {
+      "ru": "Запрещается",
+      "uz-Cyrl": "Тақиқланади",
+      "uz-Latn": "Taqiqlanadi"
+     }
+    }
+   ],
+   "source": "ptest"
+  },
+  {
+   "ext_id": "avtoimtihon-1296",
+   "category": "intersections_equal",
+   "image": "images/i1296_1.webp",
+   "texts": {
+    "ru": "На каком рисунке красный автомобиль должен уступить дорогу?",
+    "uz-Cyrl": "Қайси расмда қизил автомобиль йўл бериши керак?",
+    "uz-Latn": "Qaysi rasmda qizil avtomobil yo'l berishi kerak?"
+   },
+   "answers": [
+    {
+     "position": 1,
+     "correct": false,
+     "texts": {
+      "ru": "На 1-м рисунке",
+      "uz-Cyrl": "1-расмда",
+      "uz-Latn": "1-rasmda"
+     }
+    },
+    {
+     "position": 2,
+     "correct": true,
+     "texts": {
+      "ru": "На 2-м рисунке",
+      "uz-Cyrl": "2-расмда",
+      "uz-Latn": "2-rasmda"
+     }
+    },
+    {
+     "position": 3,
+     "correct": false,
+     "texts": {
+      "ru": "На обоих рисунках",
+      "uz-Cyrl": "Иккала расмда",
+      "uz-Latn": "Ikkala rasmda"
+     }
+    }
+   ],
+   "source": "osonprava"
+  },
+  {
+   "ext_id": "avtoimtihon-1297",
+   "category": "intersections_regulated",
+   "image": "images/i1297_1.webp",
+   "texts": {
+    "ru": "Кому должен уступить дорогу синий автомобиль?",
+    "uz-Cyrl": "Кўк автомобиль кимга йўл бериши керак?",
+    "uz-Latn": "Ko'k avtomobil kimga yo'l berishi kerak?"
+   },
+   "answers": [
+    {
+     "position": 1,
+     "correct": false,
+     "texts": {
+      "ru": "Обоим",
+      "uz-Cyrl": "Иккаласига",
+      "uz-Latn": "Ikkalasiga"
+     }
+    },
+    {
+     "position": 2,
+     "correct": true,
+     "texts": {
+      "ru": "Трамваю",
+      "uz-Cyrl": "Трамвайга",
+      "uz-Latn": "Tramvayga"
+     }
+    },
+    {
+     "position": 3,
+     "correct": false,
+     "texts": {
+      "ru": "Жёлтому автомобилю",
+      "uz-Cyrl": "Сариқ автомобилга",
+      "uz-Latn": "Sariq avtomobilga"
+     }
+    },
+    {
+     "position": 4,
+     "correct": false,
+     "texts": {
+      "ru": "Никому",
+      "uz-Cyrl": "Ҳеч кимга",
+      "uz-Latn": "Hech kimga"
+     }
+    }
+   ],
+   "source": "osonprava"
   }
  ],
  "variants": [
@@ -55948,7 +56253,14 @@
     "avtoimtihon-1287",
     "avtoimtihon-1288",
     "avtoimtihon-1289",
-    "avtoimtihon-1290"
+    "avtoimtihon-1290",
+    "avtoimtihon-1291",
+    "avtoimtihon-1292",
+    "avtoimtihon-1293",
+    "avtoimtihon-1294",
+    "avtoimtihon-1295",
+    "avtoimtihon-1296",
+    "avtoimtihon-1297"
    ]
   }
  ],
@@ -93163,6 +93475,243 @@
      {
       "type": "muhim",
       "text": "Vazirlar Mahkamasining 2023-yil 12-apreldagi 152-son qarori bilan tasdiqlangan Maʼmuriy reglament, 2-bandi: Milliy haydovchilik guvohnomalarini berish, almashtirish va yoʻqolgani oʻrniga yangisini berish YIDXP orqali DYHXX organlari yoki Davlat xizmatlari markazlari tomonidan koʻrsatiladi.\n24-band: 24. Ariza beruvchining ismi, familiyasi va otasining ismi oʻzgarganda, shuningdek, milliy haydovchilik guvohnomasini almashtirish hamda yoʻqolgani oʻrniga yangisini olish uchun DYHXX organi yoki Davlat xizmatlari markaziga oʻzi kelib murojaat qiladi yoki mustaqil tarzda YIDXPda roʻyxatdan oʻtadi.\nYIDXP — Yagona interaktiv davlat xizmatlari portali (my.gov.uz). Demak, guvohnomani almashtirish uchun my.gov.uz orqali masofadan yoki DYHXX organi yoxud Davlat xizmatlari markaziga oʻzi kelib murojaat qilinadi; reglamentning almashtirish tartibiga bagʻishlangan 3-bobida imtihon topshirish talab qilinmaydi, sugʻurta kompaniyasi esa bu xizmatni koʻrsatmaydi. Shuning uchun toʻgʻri javob — my.gov.uz portali yoki Davlat xizmatlari markazlari (DXM) orqali."
+     }
+    ]
+   }
+  },
+  {
+   "question": "avtoimtihon-1291",
+   "legal_refs": [],
+   "blocks": {
+    "ru": [
+     {
+      "type": "muhim",
+      "text": "Пункт 19 Положения о порядке проведения теоретического и практического экзаменов для получения национального водительского удостоверения на право управления автомототранспортными средствами субъектами предпринимательства — юридическими лицами (приложение № 2¹ к постановлению Кабинета Министров от 31 мая 2018 года № 408; официальный текст опубликован только на узбекском языке, ниже — перевод):\n19. Кандидатам в водители, успешно сдавшим теоретический и практический экзамены, оформляется специальный сертификат по форме согласно приложению № 4 к настоящему Положению.\nВсе реквизиты специального сертификата в автоматизированном порядке представляются органам внутренних дел и центрам государственных услуг.\nСпециальный сертификат в течение одного года со дня его выдачи является основанием для оформления национального водительского удостоверения в уполномоченном государственном органе.\nСледовательно, специальный сертификат, выдаваемый после сдачи экзаменов, в течение 1 года со дня выдачи является основанием для оформления национального водительского удостоверения. Поэтому правильный ответ — 1 год."
+     }
+    ],
+    "uz-Cyrl": [
+     {
+      "type": "muhim",
+      "text": "«Автомототранспорт воситаларини бошқариш ҳуқуқини берувчи миллий ҳайдовчилик гувоҳномасини олиш учун назарий ва амалий имтиҳонларни тадбиркорлик субъектлари — юридик шахслар томонидан ўтказиш тартиби тўғрисида»ги Низомнинг (Вазирлар Маҳкамасининг 2018 йил 31 майдаги 408-сон қарорига 2¹-илова) 19-банди:\n19. Назарий ва амалий имтиҳонларни муваффақиятли топширган ҳайдовчиликка номзодларга ушбу Низомга 4-иловага мувофиқ махсус сертификат расмийлаштириб берилади.\nМахсус сертификатнинг барча реквизитлари ички ишлар органлари ва давлат хизматлари марказларига автоматлаштирилган ҳолда тақдим этилади.\nМахсус сертификат берилган кундан бошлаб бир йил давомида ваколатли давлат органида миллий ҳайдовчилик гувоҳномасини расмийлаштириш учун асос ҳисобланади.\nДемак, имтиҳонлардан ўтгач бериладиган махсус сертификат берилган кундан бошлаб 1 йил давомида миллий ҳайдовчилик гувоҳномасини расмийлаштириш учун асос бўлади. Шунинг учун тўғри жавоб — 1 йил."
+     }
+    ],
+    "uz-Latn": [
+     {
+      "type": "muhim",
+      "text": "«Avtomototransport vositalarini boshqarish huquqini beruvchi milliy haydovchilik guvohnomasini olish uchun nazariy va amaliy imtihonlarni tadbirkorlik subyektlari — yuridik shaxslar tomonidan oʻtkazish tartibi toʻgʻrisida»gi Nizomning (Vazirlar Mahkamasining 2018-yil 31-maydagi 408-son qaroriga 2¹-ilova) 19-bandi:\n19. Nazariy va amaliy imtihonlarni muvaffaqiyatli topshirgan haydovchilikka nomzodlarga ushbu Nizomga 4-ilovaga muvofiq maxsus sertifikat rasmiylashtirib beriladi.\nMaxsus sertifikatning barcha rekvizitlari ichki ishlar organlari va davlat xizmatlari markazlariga avtomatlashtirilgan holda taqdim etiladi.\nMaxsus sertifikat berilgan kundan boshlab bir yil davomida vakolatli davlat organida milliy haydovchilik guvohnomasini rasmiylashtirish uchun asos hisoblanadi.\nDemak, imtihonlardan oʻtgach beriladigan maxsus sertifikat berilgan kundan boshlab 1 yil davomida milliy haydovchilik guvohnomasini rasmiylashtirish uchun asos boʻladi. Shuning uchun toʻgʻri javob — 1 yil."
+     }
+    ]
+   }
+  },
+  {
+   "question": "avtoimtihon-1292",
+   "legal_refs": [],
+   "blocks": {
+    "ru": [
+     {
+      "type": "muhim",
+      "text": "Пункт 13 Положения, утвержденного постановлением Кабинета Министров от 1 декабря 2018 года № 975: В нижеследующих случаях сотрудник ДПС вправе потребовать от водителя или пассажиров выйти из кабины транспортного средства: для устранения технических неисправностей транспортного средства или нарушений правил перевозки грузов; когда имеются достаточные основания полагать, что водитель находится в состоянии опьянения; для проведения сверки при непосредственном участии водителя, при выявлении отличий номеров двигателя и агрегатных узлов транспортного средств с номерами, записанными в регистрационных документах; при возникновении необходимости в проведении проверки документов транспортного средства либо наличия документов на перевозимый груз; когда водитель или пассажир подозреваются в совершении преступления; в случаях, когда нахождение водителя в кабине транспортного средства может создать угрозу безопасности дорожного движения (при наличии сомнения в душевном состоянии, возрасте водителя, подозрения о его нахождении под воздействием лекарственных препаратов, снижающих реакцию и внимание, усталости или болезненном состоянии, угрожающем безопасности дорожного движения, при наличии сомнений в возможности управления транспортным средством). Исключением являются случаи, когда водитель ограничен в возможности выхода из кабины транспортного средства в связи с физическим недостатком.\nВсе три случая из вопроса — достаточные основания полагать, что водитель пьян, устранение технической неисправности и нарушения правил перевозки груза, необходимость проверки документов — есть в этом перечне. Поэтому правильный ответ — во всех перечисленных случаях."
+     }
+    ],
+    "uz-Cyrl": [
+     {
+      "type": "muhim",
+      "text": "Вазирлар Маҳкамасининг 2018 йил 1 декабрдаги 975-сон қарори билан тасдиқланган Низомнинг 13-банди: Қуйидаги ҳолларда ЙПХ ходими ҳайдовчи ёки йўловчилардан транспорт воситаси кабинасидан чиқишини талаб қилишга ҳақли: транспорт воситасидаги техник носозликни ва юк ташиш қоидаси бузилганлигини бартараф этиш мақсадида; ҳайдовчи транспорт воситасини маст ҳолда бошқараётган деб ҳисоблашга етарли асослар мавжуд бўлганда; транспорт воситасининг двигатель ва агрегат қисмлари рақамларини рўйхатлаш ҳужжатларида ёзилган рақамлар билан фарқ аниқланган тақдирда бевосита ҳайдовчи иштирокида солиштириш мақсадида; транспорт воситасига тегишли ҳужжатлар ёки унда олиб кетилаётган юк ҳужжатлари мавжудлигини текшириш зарурати юзага келганда; ҳайдовчи ёки йўловчи жиноят содир этганликда гумон қилинаётганда; ҳайдовчининг транспорт воситаси кабинасида бўлиши йўл ҳаракати хавфсизлигини таъминлашга таҳдид солиши мумкин бўлган ҳолларда (ҳайдовчининг руҳий ҳолатига, ёшига, сезгирлик ва эътиборни сусайтирадиган дори воситалари таъсирида, йўл ҳаракати хавфсизлигига таҳдид соладиган даражадаги чарчоқлик ва бетоблик ҳолатида, транспорт воситасини бошқара олишига шубҳа бўлганда). Жисмоний нуқсони сабабли ҳайдовчининг транспорт воситаси кабинасидан чиқиш имконияти чекланган ҳолатлар бундан мустасно.\nСаволдаги учала ҳолат — ҳайдовчи маст деб ҳисоблашга етарли асос, техник носозлик ва юк ташиш қоидаси бузилишини бартараф этиш, ҳужжатларни текшириш зарурати — шу рўйхатда бор. Шунинг учун тўғри жавоб — кўрсатилган барча ҳолларда."
+     }
+    ],
+    "uz-Latn": [
+     {
+      "type": "muhim",
+      "text": "Vazirlar Mahkamasining 2018-yil 1-dekabrdagi 975-son qarori bilan tasdiqlangan Nizomning 13-bandi: Quyidagi hollarda YPX xodimi haydovchi yoki yoʻlovchilardan transport vositasi kabinasidan chiqishini talab qilishga haqli: transport vositasidagi texnik nosozlikni va yuk tashish qoidasi buzilganligini bartaraf etish maqsadida; haydovchi transport vositasini mast holda boshqarayotgan deb hisoblashga yetarli asoslar mavjud boʻlganda; transport vositasining dvigatel va agregat qismlari raqamlarini roʻyxatlash hujjatlarida yozilgan raqamlar bilan farq aniqlangan taqdirda bevosita haydovchi ishtirokida solishtirish maqsadida; transport vositasiga tegishli hujjatlar yoki unda olib ketilayotgan yuk hujjatlari mavjudligini tekshirish zarurati yuzaga kelganda; haydovchi yoki yoʻlovchi jinoyat sodir etganlikda gumon qilinayotganda; haydovchining transport vositasi kabinasida boʻlishi yoʻl harakati xavfsizligini taʼminlashga tahdid solishi mumkin boʻlgan hollarda (haydovchining ruhiy holatiga, yoshiga, sezgirlik va eʼtiborni susaytiradigan dori vositalari taʼsirida, yoʻl harakati xavfsizligiga tahdid soladigan darajadagi charchoqlik va betoblik holatida, transport vositasini boshqara olishiga shubha boʻlganda). Jismoniy nuqsoni sababli haydovchining transport vositasi kabinasidan chiqish imkoniyati cheklangan holatlar bundan mustasno.\nSavoldagi uchala holat — haydovchi mast deb hisoblashga yetarli asos, texnik nosozlik va yuk tashish qoidasi buzilishini bartaraf etish, hujjatlarni tekshirish zarurati — shu roʻyxatda bor. Shuning uchun toʻgʻri javob — koʻrsatilgan barcha hollarda."
+     }
+    ]
+   }
+  },
+  {
+   "question": "avtoimtihon-1293",
+   "legal_refs": [
+    {
+     "code": "YHQ 7-bob 36-band",
+     "title": "YHQ 7-bobi 36-bandi"
+    },
+    {
+     "code": "ПДД гл.7 п.36",
+     "title": "Пункт 36 главы 7 ПДД"
+    }
+   ],
+   "blocks": {
+    "ru": [
+     {
+      "type": "muhim",
+      "text": "Пункт 36 главы 7 ПДД: 36. Для регулирования движения трамваев, а также других маршрутных транспортных средств, движущихся по специально выделенной для них полосе, могут применяться светофоры с четырьмя круглыми сигналами бело-лунного цвета, расположенными в виде буквы «Т».\nДвижение разрешается при включении одновременно нижнего сигнала и одного или нескольких верхних. Из них левый разрешает движение налево, средний — прямо, правый — направо. При выключенном нижнем сигнале и включенных трех верхних сигналах, движение запрещено.\nНа светофоре 1 включены верхние левый и средний сигналы и нижний — разрешено движение налево и прямо. На светофоре 2 — верхние средний и правый и нижний: прямо и направо. На светофоре 3 — верхний средний и нижний: только прямо. На светофоре 4 нижний сигнал выключен, а три верхних включены — движение запрещено. Поэтому движение прямо разрешают первый, второй и третий светофоры."
+     }
+    ],
+    "uz-Cyrl": [
+     {
+      "type": "muhim",
+      "text": "ЙҲҚ 7-боби 36-банди: 36. Трамвайларнинг ҳамда махсус ажратилган тасма бўйлаб ҳаракатланаётган бошқа йўналишли транспорт воситаларининг ҳаракатланишини тартибга солиш учун «Т» ҳарфи кўринишида жойлашган тўртта доирасимон оқ ранг ишорали светофорлар қўлланилиши мумкин.\nЮқоридаги бир ёки бир нечта ва пастки ишора бир вақтнинг ўзида ёнганда, ҳаракатланишга рухсат этилади. Улардан чапдагиси чапга, ўнгдагиси ўнгга, ўртадагиси тўғрига юришга рухсат беради. Пастдаги ишора ўчирилиб, юқоридаги учта ишора бир вақтда ёнса, ҳаракатланиш тақиқланади.\n1-светофорда юқоридаги чап ва ўрта ҳамда пастки ишора ёнган — чапга ва тўғрига юришга рухсат. 2-светофорда юқоридаги ўрта ва ўнг ҳамда пастки ишора ёнган — тўғрига ва ўнгга. 3-светофорда юқоридаги ўрта ва пастки ишора ёнган — фақат тўғрига. 4-светофорда пастки ишора ўчган, юқоридаги учтаси ёнган — ҳаракатланиш тақиқланади. Шунинг учун тўғрига юришга биринчи, иккинчи ва учинчи светофор рухсат беради."
+     }
+    ],
+    "uz-Latn": [
+     {
+      "type": "muhim",
+      "text": "YHQ 7-bobi 36-bandi: 36. Tramvaylarning hamda maxsus ajratilgan tasma boʻylab harakatlanayotgan boshqa yoʻnalishli transport vositalarining harakatlanishini tartibga solish uchun “T” harfi koʻrinishida joylashgan toʻrtta doirasimon oq rang ishorali svetoforlar qoʻllanilishi mumkin.\nYuqoridagi bir yoki bir nechta va pastki ishora bir vaqtning oʻzida yonganda, harakatlanishga ruxsat etiladi. Ulardan chapdagisi chapga, oʻngdagisi oʻngga, oʻrtadagisi toʻgʻriga yurishga ruxsat beradi. Pastdagi ishora oʻchirilib, yuqoridagi uchta ishora bir vaqtda yonsa, harakatlanish taqiqlanadi.\n1-svetoforda yuqoridagi chap va oʻrta hamda pastki ishora yongan — chapga va toʻgʻriga yurishga ruxsat. 2-svetoforda yuqoridagi oʻrta va oʻng hamda pastki ishora yongan — toʻgʻriga va oʻngga. 3-svetoforda yuqoridagi oʻrta va pastki ishora yongan — faqat toʻgʻriga. 4-svetoforda pastki ishora oʻchgan, yuqoridagi uchtasi yongan — harakatlanish taqiqlanadi. Shuning uchun toʻgʻriga yurishga birinchi, ikkinchi va uchinchi svetofor ruxsat beradi."
+     }
+    ]
+   }
+  },
+  {
+   "question": "avtoimtihon-1294",
+   "legal_refs": [
+    {
+     "code": "YHQ 16-bob 105-band",
+     "title": "YHQ 16-bobi 105-bandi"
+    },
+    {
+     "code": "ПДД гл.16 п.105",
+     "title": "Пункт 105 главы 16 ПДД"
+    }
+   ],
+   "blocks": {
+    "ru": [
+     {
+      "type": "muhim",
+      "text": "Пункт 105 главы 16 ПДД: 105. На перекрестке равнозначных дорог водитель безрельсового транспортного средства обязан уступить дорогу транспортным средствам, приближающимся справа. Этим же правилом должны руководствоваться между собой водители трамваев.\nНа таких перекрестках трамвай имеет право на приоритет движения перед безрельсовыми транспортными средствами, независимо от направления его движения.\nНа перекрёстке нет ни знаков, ни светофоров — дороги равнозначные. Трамвай проезжает первым независимо от направления движения. Справа от зелёного автомобиля никого нет, и его путь не пересекается с путём трамвая, поэтому он проезжает одновременно с трамваем. Чёрный автомобиль уступает зелёному, приближающемуся справа, и проезжает после него. Синий автомобиль уступает трамваю и чёрному автомобилю, приближающемуся справа, — он проезжает последним. Поэтому правильный ответ — вторым."
+     }
+    ],
+    "uz-Cyrl": [
+     {
+      "type": "muhim",
+      "text": "ЙҲҚ 16-боби 105-банди: 105. Тенг аҳамиятга эга бўлган йўллар кесишган чорраҳада рельссиз транспорт воситасининг ҳайдовчиси ўнгдан яқинлашаётган транспорт воситаларига йўл бериши шарт. Бу қоидага трамвай ҳайдовчилари ҳам ўзаро амал қилишлари керак.\nБундай чорраҳаларда кейинги ҳаракат йўналишидан қатъий назар, трамвай рельссиз транспорт воситаларига нисбатан олдин ўтиш ҳуқуқига эга бўлади.\nЧорраҳада белги ҳам, светофор ҳам йўқ — йўллар тенг аҳамиятли. Трамвай йўналишидан қатъий назар биринчи ўтади. Яшил автомобилнинг ўнг томонида ҳеч ким йўқ ва унинг йўли трамвай йўли билан кесишмайди, шунинг учун у трамвай билан бир вақтда ўтади. Қора автомобиль ўнгдан яқинлашаётган яшил автомобилга йўл беради ва ундан кейин ўтади. Кўк автомобиль трамвайга ва ўнг томонидан келаётган қора автомобилга йўл беради — у охирги ўтади. Шунинг учун тўғри жавоб — иккинчи."
+     }
+    ],
+    "uz-Latn": [
+     {
+      "type": "muhim",
+      "text": "YHQ 16-bobi 105-bandi: 105. Teng ahamiyatga ega boʻlgan yoʻllar kesishgan chorrahada relssiz transport vositasining haydovchisi oʻngdan yaqinlashayotgan transport vositalariga yoʻl berishi shart. Bu qoidaga tramvay haydovchilari ham oʻzaro amal qilishlari kerak.\nBunday chorrahalarda keyingi harakat yoʻnalishidan qatʼiy nazar, tramvay relssiz transport vositalariga nisbatan oldin oʻtish huquqiga ega boʻladi.\nChorrahada belgi ham, svetofor ham yoʻq — yoʻllar teng ahamiyatli. Tramvay yoʻnalishidan qatʼiy nazar birinchi oʻtadi. Yashil avtomobilning oʻng tomonida hech kim yoʻq va uning yoʻli tramvay yoʻli bilan kesishmaydi, shuning uchun u tramvay bilan bir vaqtda oʻtadi. Qora avtomobil oʻngdan yaqinlashayotgan yashil avtomobilga yoʻl beradi va undan keyin oʻtadi. Koʻk avtomobil tramvayga va oʻng tomonidan kelayotgan qora avtomobilga yoʻl beradi — u oxirgi oʻtadi. Shuning uchun toʻgʻri javob — ikkinchi."
+     }
+    ]
+   }
+  },
+  {
+   "question": "avtoimtihon-1295",
+   "legal_refs": [
+    {
+     "code": "YHQ 13-bob 91-band",
+     "title": "YHQ 13-bobi 91-bandi"
+    },
+    {
+     "code": "ПДД гл.13 п.91",
+     "title": "Пункт 91 главы 13 ПДД"
+    },
+    {
+     "code": "ПДД Прил.№1",
+     "title": "Приложение № 1 к ПДД"
+    },
+    {
+     "code": "Belgi 5.12",
+     "title": "знак 5.12"
+    }
+   ],
+   "blocks": {
+    "ru": [
+     {
+      "type": "muhim",
+      "text": "Пункт 91 главы 13 ПДД: 91. Остановка запрещается в следующих местах: … на остановочных площадках, местах остановки маршрутных транспортных средств, в том числе обозначенных дорожной разметкой 1.17, а при их отсутствии — на расстоянии ближе 15 м от указателя места остановки маршрутных транспортных средств и остановок с обеих сторон по ходу движения (кроме остановки для посадки или высадки пассажиров, если это не создаст помех движению маршрутных транспортных средств);\nПриложение № 1 к ПДД (дорожные знаки), раздел 5 «Информационно-указательные знаки»: 5.12. «Место остановки автобуса и (или) троллейбуса».\nНа рисунке автобус заезжает в «карман» остановки, у которого установлен знак 5.12, на остановке ждут пассажиры. Остановка предназначена для посадки и высадки пассажиров, а запрет пункта 91 не распространяется на остановку для посадки или высадки пассажиров, если это не создаёт помех маршрутным транспортным средствам. Поэтому высадить пассажиров здесь разрешается."
+     }
+    ],
+    "uz-Cyrl": [
+     {
+      "type": "muhim",
+      "text": "ЙҲҚ 13-боби 91-банди: 91. Қуйидагиларда тўхташ тақиқланади: … бекат майдончаларида, йўналишли транспорт воситалари тўхташ жойларида, жумладан, 1.17 чизиғи билан белгиланган, улар бўлмаганда эса йўналишли транспорт воситалари тўхташ жойи белгилари ва бекатдан ҳаракатланиш йўналиши бўйлаб (етмасдан ва ўтиб кетиб) 15 метрдан кам масофада (йўналишли транспорт воситалари ҳаракатига халақит бермаса йўловчиларни чиқариш ёки тушириш учун тўхташ бундан мустасно);\nЙҲҚ 1-иловаси (йўл белгилари), 5-бўлим «Ахборот-кўрсатгич белгилари»: 5.12. «Автобус ва (ёки) троллейбус тўхташ жойи».\nРасмда автобус 5.12 белгиси ўрнатилган бекат чўнтагига кирмоқда, бекатда йўловчилар кутиб турибди. Бекат йўловчиларни чиқариш ва тушириш учун мўлжалланган; 91-банддаги тақиқ ҳам, йўналишли транспорт воситаларига халақит бермаса, йўловчиларни чиқариш ёки тушириш учун тўхташни истисно қилади. Шунинг учун одам туширишга рухсат этилади."
+     }
+    ],
+    "uz-Latn": [
+     {
+      "type": "muhim",
+      "text": "YHQ 13-bobi 91-bandi: 91. Quyidagilarda toʻxtash taqiqlanadi: … bekat maydonchalarida, yoʻnalishli transport vositalari toʻxtash joylarida, jumladan, 1.17 chizigʻi bilan belgilangan, ular boʻlmaganda esa yoʻnalishli transport vositalari toʻxtash joyi belgilari va bekatdan harakatlanish yoʻnalishi boʻylab (yetmasdan va oʻtib ketib) 15 metrdan kam masofada (yoʻnalishli transport vositalari harakatiga xalaqit bermasa yoʻlovchilarni chiqarish yoki tushirish uchun toʻxtash bundan mustasno);\nYHQ 1-ilovasi (yoʻl belgilari), 5-boʻlim «Axborot-koʻrsatgich belgilari»: 5.12. “Avtobus va (yoki) trolleybus toʻxtash joyi”.\nRasmda avtobus 5.12 belgisi oʻrnatilgan bekat choʻntagiga kirmoqda, bekatda yoʻlovchilar kutib turibdi. Bekat yoʻlovchilarni chiqarish va tushirish uchun moʻljallangan; 91-banddagi taqiq ham, yoʻnalishli transport vositalariga xalaqit bermasa, yoʻlovchilarni chiqarish yoki tushirish uchun toʻxtashni istisno qiladi. Shuning uchun odam tushirishga ruxsat etiladi."
+     }
+    ]
+   }
+  },
+  {
+   "question": "avtoimtihon-1296",
+   "legal_refs": [
+    {
+     "code": "YHQ 16-bob 105-band",
+     "title": "YHQ 16-bobi 105-bandi"
+    },
+    {
+     "code": "YHQ 16-bob 107-band",
+     "title": "YHQ 16-bobi 107-bandi"
+    },
+    {
+     "code": "ПДД гл.16 п.105",
+     "title": "Пункт 105 главы 16 ПДД"
+    },
+    {
+     "code": "ПДД гл.16 п.107",
+     "title": "Пункт 107 главы 16 ПДД"
+    }
+   ],
+   "blocks": {
+    "ru": [
+     {
+      "type": "muhim",
+      "text": "Пункт 105 главы 16 ПДД: 105. На перекрестке равнозначных дорог водитель безрельсового транспортного средства обязан уступить дорогу транспортным средствам, приближающимся справа. Этим же правилом должны руководствоваться между собой водители трамваев.\nПункт 107 главы 16 ПДД: 107. При повороте налево или развороте водитель безрельсового транспортного средства обязан уступить дорогу транспортным средствам, движущимся по равнозначной дороге со встречного направления прямо или направо. Этим же правилом должны руководствоваться между собой водители трамваев.\nНа обоих рисунках на перекрёстке нет ни знаков, ни светофоров — дороги равнозначные; красный автомобиль поворачивает налево (включён левый указатель поворота). На рисунке 1 зелёный автомобиль приближается слева: красный находится у него справа, поэтому дорогу красному уступает зелёный. На рисунке 2 синий автомобиль едет со встречного направления прямо: по пункту 107 поворачивающий налево красный автомобиль уступает ему дорогу. Поэтому правильный ответ — на 2-м рисунке."
+     }
+    ],
+    "uz-Cyrl": [
+     {
+      "type": "muhim",
+      "text": "ЙҲҚ 16-боби 105-банди: 105. Тенг аҳамиятга эга бўлган йўллар кесишган чорраҳада рельссиз транспорт воситасининг ҳайдовчиси ўнгдан яқинлашаётган транспорт воситаларига йўл бериши шарт. Бу қоидага трамвай ҳайдовчилари ҳам ўзаро амал қилишлари керак.\nЙҲҚ 16-боби 107-банди: 107. Чапга бурилишда ёки қайрилиб олишда рельссиз транспорт воситасининг ҳайдовчиси тенг аҳамиятли йўлдан қарама-қарши йўналишдан тўғрига ёки ўнгга ҳаракатланаётган транспорт воситаларига йўл бериши шарт. Бу қоидага трамвай ҳайдовчилари ҳам ўзаро амал қилишлари керак.\nИккала расмда ҳам чорраҳада белги ва светофор йўқ — йўллар тенг аҳамиятли; қизил автомобиль чапга бурилмоқда (чап бурилиш кўрсаткичи ёниб турибди). 1-расмда яшил автомобиль чап томондан келмоқда: қизил автомобиль унинг ўнг томонида, шунинг учун яшил автомобиль қизилга йўл беради. 2-расмда кўк автомобиль қарама-қарши йўналишдан тўғрига келмоқда: 107-бандга кўра чапга бурилаётган қизил автомобиль унга йўл беради. Шунинг учун тўғри жавоб — 2-расмда."
+     }
+    ],
+    "uz-Latn": [
+     {
+      "type": "muhim",
+      "text": "YHQ 16-bobi 105-bandi: 105. Teng ahamiyatga ega boʻlgan yoʻllar kesishgan chorrahada relssiz transport vositasining haydovchisi oʻngdan yaqinlashayotgan transport vositalariga yoʻl berishi shart. Bu qoidaga tramvay haydovchilari ham oʻzaro amal qilishlari kerak.\nYHQ 16-bobi 107-bandi: 107. Chapga burilishda yoki qayrilib olishda relssiz transport vositasining haydovchisi teng ahamiyatli yoʻldan qarama-qarshi yoʻnalishdan toʻgʻriga yoki oʻngga harakatlanayotgan transport vositalariga yoʻl berishi shart. Bu qoidaga tramvay haydovchilari ham oʻzaro amal qilishlari kerak.\nIkkala rasmda ham chorrahada belgi va svetofor yoʻq — yoʻllar teng ahamiyatli; qizil avtomobil chapga burilmoqda (chap burilish koʻrsatkichi yonib turibdi). 1-rasmda yashil avtomobil chap tomondan kelmoqda: qizil avtomobil uning oʻng tomonida, shuning uchun yashil avtomobil qizilga yoʻl beradi. 2-rasmda koʻk avtomobil qarama-qarshi yoʻnalishdan toʻgʻriga kelmoqda: 107-bandga koʻra chapga burilayotgan qizil avtomobil unga yoʻl beradi. Shuning uchun toʻgʻri javob — 2-rasmda."
+     }
+    ]
+   }
+  },
+  {
+   "question": "avtoimtihon-1297",
+   "legal_refs": [
+    {
+     "code": "YHQ 15-bob 101-band",
+     "title": "YHQ 15-bobi 101-bandi"
+    },
+    {
+     "code": "YHQ 15-bob 99-band",
+     "title": "YHQ 15-bobi 99-bandi"
+    },
+    {
+     "code": "ПДД гл.15 п.101",
+     "title": "Пункт 101 главы 15 ПДД"
+    },
+    {
+     "code": "ПДД гл.15 п.99",
+     "title": "Пункт 99 главы 15 ПДД"
+    }
+   ],
+   "blocks": {
+    "ru": [
+     {
+      "type": "muhim",
+      "text": "Пункт 101 главы 15 ПДД: 101. Если сигналы светофора или регулировщика разрешают движение одновременно трамваю и безрельсовым транспортным средствам, то трамвай имеет право на первоочередное движение, независимо от направления его движения.\nПункт 99 главы 15 ПДД: 99. При повороте налево или развороте по разрешающему сигналу светофора водитель безрельсового транспортного средства обязан уступить дорогу транспортным средствам, движущимся со встречного направления прямо или направо.\nЗелёный сигнал светофора разрешает движение и синему автомобилю, и встречным трамваю и жёлтому автомобилю. По пункту 101 в такой ситуации трамвай имеет право на первоочередное движение независимо от направления — даже при повороте налево. Жёлтый автомобиль поворачивает налево и по пункту 99 уступает синему, движущемуся прямо. Поэтому синий автомобиль уступает дорогу только трамваю."
+     }
+    ],
+    "uz-Cyrl": [
+     {
+      "type": "muhim",
+      "text": "ЙҲҚ 15-боби 101-банди: 101. Агар светофор ёки тартибга солувчининг ишоралари трамвай ва рельссиз транспорт воситаларига бир вақтда ҳаракатланишга рухсат берса, ҳаракатланиш йўналишидан қатъи назар, трамвай олдин ўтиш ҳуқуқига эга бўлади.\nЙҲҚ 15-боби 99-банди: 99. Светофорнинг рухсат этувчи ишорасида чапга бурилаётган ёки қайрилиб олаётган рельссиз транспорт воситасининг ҳайдовчиси қарама-қарши томондан тўғрига ҳаракатланаётган ва ўнгга бурилаётган транспорт воситаларига йўл бериши шарт.\nСветофорларнинг яшил ишораси кўк автомобилга ҳам, қарама-қарши томондан келаётган трамвай ва сариқ автомобилга ҳам ҳаракатланишга рухсат беради. 101-бандга кўра бундай ҳолда трамвай йўналишидан қатъи назар олдин ўтади — у чапга бурилаётган бўлса ҳам. Сариқ автомобиль эса чапга бурилмоқда, шунинг учун 99-бандга кўра у тўғрига кетаётган кўк автомобилга йўл беради. Демак, кўк автомобиль фақат трамвайга йўл беради."
+     }
+    ],
+    "uz-Latn": [
+     {
+      "type": "muhim",
+      "text": "YHQ 15-bobi 101-bandi: 101. Agar svetofor yoki tartibga soluvchining ishoralari tramvay va relssiz transport vositalariga bir vaqtda harakatlanishga ruxsat bersa, harakatlanish yoʻnalishidan qatʼi nazar, tramvay oldin oʻtish huquqiga ega boʻladi.\nYHQ 15-bobi 99-bandi: 99. Svetoforning ruxsat etuvchi ishorasida chapga burilayotgan yoki qayrilib olayotgan relssiz transport vositasining haydovchisi qarama-qarshi tomondan toʻgʻriga harakatlanayotgan va oʻngga burilayotgan transport vositalariga yoʻl berishi shart.\nSvetoforlarning yashil ishorasi koʻk avtomobilga ham, qarama-qarshi tomondan kelayotgan tramvay va sariq avtomobilga ham harakatlanishga ruxsat beradi. 101-bandga koʻra bunday holda tramvay yoʻnalishidan qatʼi nazar oldin oʻtadi — u chapga burilayotgan boʻlsa ham. Sariq avtomobil esa chapga burilmoqda, shuning uchun 99-bandga koʻra u toʻgʻriga ketayotgan koʻk avtomobilga yoʻl beradi. Demak, koʻk avtomobil faqat tramvayga yoʻl beradi."
      }
     ]
    }
