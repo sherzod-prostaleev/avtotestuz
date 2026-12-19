@@ -9,8 +9,8 @@ does not represent a long-term security claim.
 Every ID in `win7-govuln-allowlist.txt` is covered by this record:
 
 - **Owner:** Sherzod, station maintainer
-- **Last review:** 2026-11-20 (advisory review; previous advisory reviews 2026-10-22, 2026-10-09; release review 2026-08-22, agent 1.1.0)
-- **Next review:** 2026-12-20, and before every station release
+- **Last review:** 2026-12-19 (advisory review; previous advisory reviews 2026-11-20, 2026-10-22, 2026-10-09; release review 2026-08-22, agent 1.1.0)
+- **Next review:** 2027-01-19, and before every station release
 - **Evidence:** the CI `station-vulnerability-scan` job retains the exact
   Windows/386 binary build metadata and `govulncheck -mode=binary` report.
 
@@ -136,6 +136,22 @@ header race on oversized HTTP/1.1 bodies), is fixed only in Go 1.26.11 /
 listener is bound to `127.0.0.1` and serves only the local kiosk browser on the
 classroom PC; the maintained backend API has already been upgraded to Go
 1.26.11.
+
+## What the 2026-12-19 review added
+
+Five standard-library IDs are fixed only in Go 1.26.12 / 1.27.5, so they fall
+under the first exception class above: `GO-2026-7037` (allocations parsing
+RFC 2231 media-type parameters), `GO-2026-7039` (`mime/multipart`
+Content-Disposition memory pinning), `GO-2026-7049` (HTTPS-proxy connection
+pooled under the target host), `GO-2026-7051` (IDNA hostname CPU) and
+`GO-2026-7052` (trailer deduplication in the HTTP/2 server path behind
+`ReverseProxy`). None of them can be driven by someone off the PC: the agent
+never parses forms or multipart bodies, its local listener is plain HTTP/1.1
+on `127.0.0.1`, its outbound transport is HTTP/1.1-only and dials only the
+configured hosts over TLS, and its only plain-HTTP request is the loopback
+status probe, which is never proxied. The allowlist entries record the
+reachable path for each ID. The maintained backend API moves to Go 1.26.12
+and `golang.org/x/net` v0.64.0 in the same change.
 
 Authenticode signing and reputation work remain required before any claim of
 long-term operational compatibility. This repository does not perform live

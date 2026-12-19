@@ -199,3 +199,45 @@ GO-2026-6809
 #                 listener is bound to 127.0.0.1 and serves only the local
 #                 kiosk browser on the same classroom PC.
 GO-2026-6859
+# Reviewed 2026-12-19 (advisory review, no agent release; shipped agent
+# unchanged). Five standard-library IDs fixed only in Go 1.26.12 / 1.27.5,
+# i.e. outside the Go 1.20 family that Windows 7 requires. The agent serves
+# plain HTTP/1.1 on 127.0.0.1 to the local kiosk browser only, and its
+# outbound transport (internal/netclient) is HTTP/1.1 only (own TLS config,
+# ForceAttemptHTTP2 false) and dials only the configured hosts.
+#   GO-2026-7037  net/http, net/http/httputil, mime/multipart: excessive
+#                 allocations parsing RFC 2231 continuation parameters in a
+#                 Content-Type or Content-Disposition header. The agent never
+#                 parses request forms or multipart bodies; the reachable path
+#                 is ReverseProxy.flushInterval reading the upstream
+#                 response's Content-Type, a header written by our own origin
+#                 over the agent's TLS connection. Impersonating that origin
+#                 is the precondition; the effect is memory pressure in the
+#                 local proxy on one classroom PC.
+#   GO-2026-7039  mime/multipart: a long Content-Disposition header pinned in
+#                 memory by a short field or file name. Not reachable at
+#                 symbol level: the agent never reads a multipart part.
+#   GO-2026-7049  net/http: an https:// proxy could read later HTTPS requests
+#                 after the client sent a plain-HTTP request to the same host
+#                 through it. netclient honours HTTPS_PROXY / HTTP_PROXY
+#                 (ProxyFromEnvironment; the Windows system proxy is not
+#                 read), but every upstream request it makes is https://; the
+#                 agent's only plain-HTTP request is the 127.0.0.1 status
+#                 probe, which ProxyFromEnvironment never proxies. The
+#                 triggering sequence does not occur.
+#   GO-2026-7051  net/http IDNA: no label-length limit when converting a long
+#                 invalid Unicode hostname (CPU). Hostnames reaching
+#                 Request.write come from the embedded configuration (the
+#                 proxy's Director rewrites Host and URL to the configured
+#                 upstream) or from manifests our own origin serves; the
+#                 kiosk browser cannot choose one.
+#   GO-2026-7052  net/http trailer deduplication when ReverseProxy forwards
+#                 a very large number of trailers from a malicious backend
+#                 (CPU). The stdlib symbols are the HTTP/2 server path; the
+#                 local listener speaks plain HTTP/1.1 (no TLS, no h2c), and
+#                 the only backend is our own origin over TLS.
+GO-2026-7037
+GO-2026-7039
+GO-2026-7049
+GO-2026-7051
+GO-2026-7052
